@@ -1,0 +1,89 @@
+{
+  "transfers": [
+    {
+      "loan_id": "LN-1004",
+      "effective_date": "2026-03-01",
+      "transfer_kind": "sale",
+      "changes": {
+        "payee": true,
+        "payment_address": true,
+        "account_number": false,
+        "payment_amount": false
+      },
+      "exception": null,
+      "notices": [
+        {
+          "kind": "goodbye",
+          "sent_date": "2026-02-15",
+          "at_settlement": false,
+          "contents": {
+            "effective_date": "2026-03-01",
+            "transferee_contact": {
+              "name": "Birch Loan Servicing",
+              "address": "40 Example Way, Sampletown",
+              "phone": "800-555-0142",
+              "phone_type": "local"
+            },
+            "transferor_contact": {
+              "name": "Maple Mortgage Servicing",
+              "address": "12 Sample Street, Exampleville",
+              "phone": "800-555-0118",
+              "phone_type": "toll_free"
+            },
+            "transferor_cease_date": "2026-02-28",
+            "transferee_begin_date": "2026-03-01",
+            "optional_insurance_statement": true,
+            "terms_unaffected_statement": true
+          }
+        },
+        {
+          "kind": "hello",
+          "sent_date": "2026-03-17",
+          "at_settlement": false,
+          "contents": {
+            "effective_date": "2026-03-01",
+            "transferee_contact": {
+              "name": "Birch Loan Servicing",
+              "address": "40 Example Way, Sampletown",
+              "phone": "800-555-0142",
+              "phone_type": "toll_free"
+            },
+            "transferor_contact": {
+              "name": "Maple Mortgage Servicing",
+              "address": "12 Sample Street, Exampleville",
+              "phone": "800-555-0118",
+              "phone_type": "toll_free"
+            },
+            "transferor_cease_date": "2026-02-28",
+            "transferee_begin_date": "2026-03-01",
+            "optional_insurance_statement": true
+          }
+        }
+      ],
+      "payments": [
+        {
+          "id": "P-1",
+          "due_date": "2026-04-01",
+          "grace_days": 15,
+          "received_by": "transferor",
+          "received_date": "2026-04-10",
+          "forwarded_date": "2026-05-05",
+          "returned_date": null,
+          "late_fee": false,
+          "reported_late": false
+        },
+        {
+          "id": "P-2",
+          "due_date": "2026-04-01",
+          "grace_days": 15,
+          "received_by": "transferor",
+          "received_date": "2026-04-16",
+          "forwarded_date": null,
+          "returned_date": null,
+          "late_fee": true,
+          "reported_late": false
+        }
+      ]
+    }
+  ]
+}
